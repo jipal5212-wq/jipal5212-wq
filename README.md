@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ashish-kumar-pal-59a9122b9/">LinkedIn</a> •
-  <a href="https://leetcode.com/u/ashish_astro/">LeetCode</a> 
+  <a href="https://leetcode.com/u/ashish_astro/">LeetCode</a> •
   <a href="mailto:jipal5212@gmail.com">Email</a>
 </p>
 
